@@ -4,6 +4,13 @@ Proyecto de automatización de pruebas de API REST utilizando **Karate DSL** y *
 
 ---
 
+## Requisitos previos
+
+- **Java 17** o superior → `java -version`
+- **Maven 3.6** o superior → `mvn -version`
+
+---
+
 ## Pasos para ejecutar el proyecto
 
 ### 1. Clonar el repositorio
