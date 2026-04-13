@@ -6,7 +6,7 @@ Feature: Signup
     * def newUser = 'user_' + java.lang.System.currentTimeMillis()
     * def password = 'mypassword'
 
-  @smoke
+  @smoke @createUser
   Scenario: Crear un nuevo usuario
     Given request { username: '#(newUser)', password: '#(password)' }
     When method post
