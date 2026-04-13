@@ -9,7 +9,7 @@
 
 ### Signup — Registro de usuario
 
-![Reporte Signup](docs/images/report-signup.png)
+![Reporte Signup](reports/report-signup.png)
 
 | Escenario                              | Estado  |
 | -------------------------------------- | ------- |
@@ -18,7 +18,7 @@
 
 ### Login — Inicio de sesión
 
-![Reporte Login](docs/images/report-login.png)
+![Reporte Login](reports/report-login.png)
 
 | Escenario                              | Estado  |
 | -------------------------------------- | ------- |
