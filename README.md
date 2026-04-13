@@ -1,4 +1,4 @@
-# AUTO_API_KARATE_CHALLENGE
+# Reto de Automatización de API Karate
 
 Proyecto de automatización de pruebas de API REST utilizando **Karate DSL** y **JUnit 5**, orientado a validar los flujos de autenticación (registro e inicio de sesión) de la API pública [DemoBlaze](https://api.demoblaze.com).
 
